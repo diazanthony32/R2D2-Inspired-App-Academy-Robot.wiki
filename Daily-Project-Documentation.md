@@ -5,6 +5,7 @@ Well, its almost the end and I wanted to go out with a bang, decided to make a R
 February 16
 - Proposal for App Academy Started and Finished
 - Installed 123D Design
+- [The Start of something new](https://www.youtube.com/watch?v=I6EOUaWscrE)
 
 February 17
 - Got the downloads from James Bruton's R6 Droid (Thanks James!) for inspiration.
@@ -17,3 +18,4 @@ February 18
 February 24
 - Finally Pushed everything to GitHub (Man, that was a struggle. Thanks Moises)
 - Received the Bluetooth Dongle From Amazon Today, next is the USB shield.
+- Set ups the wiki page for the project on GitHub.com
