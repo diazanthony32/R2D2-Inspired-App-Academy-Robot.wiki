@@ -1,7 +1,4 @@
-Welcome to the R2D2-Inspired-App-Academy-Robot wiki!
-
-App Academy Senior Capstone Final Project Daily Documentation
--
+#App Academy Senior Capstone Final Project Daily Documentation
 
 Well, its almost the end and I wanted to go out with a bang, decided to make a R2 droid for App Academy. What did I get myself into... Oh well, this is going to be fun and I hope to remember to write everything I've done. First time doing that as well, it's a project of firsts. Well, lets get started.
 
