@@ -4,28 +4,28 @@ Well, its almost the end and I wanted to go out with a bang, decided to make a R
 
 (Its not exactly Everyday Progress, I only log when I make significant progress or hit a problem to avoid saying "made progress on" everyday...)
 
-Tuesday, February 16
+###Tuesday, February 16
 - Proposal for App Academy Started and Finished
 - Installed 123D Design
 - [The Start of something new](https://www.youtube.com/watch?v=I6EOUaWscrE)
 
-Wednesday, February 17
+###Wednesday, February 17
 - Got the downloads from James Bruton's R6 Droid (Thanks James!) for inspiration.
 - Submission of the Proposal
 
-Thursday, February 18
+###Thursday, February 18
 - Started Document for "Materials"
 - Started Document for "Brainstorming"
 
-Wednesday, February 24
+###Wednesday, February 24
 - Finally Pushed everything to GitHub (Man, that was a struggle. Thanks Moises)
 - Received the Bluetooth Dongle From Amazon Today, next is the USB shield.
 - Set ups the wiki page for the project on GitHub.com
 
-Friday, February 26
+###Friday, February 26
 - Had a quick meet-up with Moises to decide basic elements, next meet is next week
 - Started the 3D modeling of the Droid of tinkercad.com
 
-Saturday, February 27
+###Saturday, February 27
 - Finished the Basic 3D Body Structure of the droid
 - Finished the Basic Model A Head of the Droid
