@@ -24,8 +24,12 @@ Well, its almost the end and I wanted to go out with a bang, decided to make a R
 
 ###Friday: February 26, 2016
 - Had a quick meet-up with Moises to decide basic elements, next meet is next week
-- Started the 3D modeling of the Droid of tinkercad.com
+- Started the 3D modeling of the Droid [Here](https://www.tinkercad.com/things/j7NEddRawRP-r2d2-inspired-bot) on tinkercad.com
 
 ###Saturday: February 27, 2016
 - Finished the Basic 3D Body Structure of the droid
 - Finished the Basic Model A Head of the Droid
+
+###Sunday: February 28, 2016
+- Started & Finished Basic Model B Head of the Droid
+- Started Leg structure of the Droid
