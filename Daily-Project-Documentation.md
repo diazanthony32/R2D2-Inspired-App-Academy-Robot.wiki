@@ -4,6 +4,8 @@ Well, its almost the end and I wanted to go out with a bang, decided to make a R
 
 (Its not exactly Everyday Progress, I only log when I make significant progress or hit a problem to avoid saying "made progress on" everyday...)
 
+##Feburary
+
 ###Tuesday: February 16, 2016
 - Proposal for App Academy Started and Finished
 - Installed 123D Design
@@ -33,3 +35,11 @@ Well, its almost the end and I wanted to go out with a bang, decided to make a R
 ###Sunday: February 28, 2016
 - Started & Finished Basic Model B Head of the Droid
 - Started Leg structure of the Droid
+
+###Monday: February 29, 2016 (LEAP YEAR!!!)
+- Finished Leg Structure of the Droid
+- Started and created the Inner third leg of the droid
+- Created a copy of the Droid in three legged mode at a 22.5 degree angle (kinda cool)
+- Starting the details of the droid (eyepiece, vents, etc.)
+
+##March
