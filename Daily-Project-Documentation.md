@@ -46,4 +46,5 @@ Well, its almost the end and I wanted to go out with a bang, decided to make a R
 ##March
 
 ###Tuesday: March 1, 2016
-- (to be determined)
+- Successfully uploaded the USB Host shield library to the Arduino Library
+- [Damn Daniel...](https://www.youtube.com/watch?v=RZYOidfxbLA)
