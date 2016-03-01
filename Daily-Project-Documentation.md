@@ -45,5 +45,5 @@ Well, its almost the end and I wanted to go out with a bang, decided to make a R
 
 ##March
 
-##Tuesday: March 1, 2016
-- to be determined
+###Tuesday: March 1, 2016
+- (to be determined)
