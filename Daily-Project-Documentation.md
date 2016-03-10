@@ -48,3 +48,18 @@ Well, its almost the end and I wanted to go out with a bang, decided to make a R
 ###Tuesday: March 1, 2016
 - Successfully uploaded the USB Host shield library to the Arduino Library
 - [Damn Daniel...](https://www.youtube.com/watch?v=RZYOidfxbLA)
+
+###Friday: March 4, 2016
+- Received the USB Host shield from [Amazon](http://www.amazon.com/gp/product/B00SSQAI0K?keywords=arduino%20usb%20shield&qid=1457639316&ref_=sr_1_3&sr=8-3).
+
+###Tuesday: March 8, 2016
+- Successfully changed the master address of the Ps3 Controller to connect with a Bluetooth Dongle 
+- Made the code for connecting the controller to arduino work together
+
+###Wednesday: March 9, 2016
+- Added a Led to control on and off with the cross button
+- Added Servo controls to the controller
+using directional pad
+
+###Thursday: March 10, 2016
+- Attempt at motor controls
