@@ -58,8 +58,14 @@ Well, its almost the end and I wanted to go out with a bang, decided to make a R
 
 ###Wednesday: March 9, 2016
 - Added a Led to control on and off with the cross button
-- Added Servo controls to the controller
-using directional pad
+- Added Servo controls to the controller using directional pad
 
 ###Thursday: March 10, 2016
 - Attempt at motor controls
+
+###Friday: March 11, 2016
+- Finished motor controlling with both left and right triggers
+- Going to look up multitasking controls for the droid 
+
+###Monday: March 21, 2016
+- Polishing up the Materials List
