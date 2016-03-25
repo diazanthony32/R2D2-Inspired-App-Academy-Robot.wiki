@@ -11,7 +11,7 @@ This is what I (and you if you do it too) may need for this ambitious project. I
 - [USB Host Shield](http://www.amazon.com/gp/product/B014QKT4VA?psc=1&redirect=true&ref_=oh_aui_detailpage_o01_s00) ~$20
 - [Dongle Bluetooth](http://www.amazon.com/gp/product/B007Q45EF4?psc=1&redirect=true&ref_=oh_aui_detailpage_o04_s00) ~$15
 - [Autodesk 123D Design](http://www.123dapp.com/design) (for modeling) ~$FREE
-- [Tinkercad]{https://www.tinkercad.com/} (also for modeling) ~$FREE
+- [Tinkercad](https://www.tinkercad.com/) (also for modeling) ~$FREE
 - Time (Lots of this too) 
 - Scrap Wood ~(I had a lot to Spare)
 
