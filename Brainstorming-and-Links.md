@@ -62,11 +62,11 @@ Mini Description:
 
 ###Links:
 ***
-- Link to all Photos and videos of project
+- Link to all Photos and videos of project  
 https://drive.google.com/folderview?id=0B-lo2EkiycDnN290bkpIczRTckU&usp=sharing
 - Connecting a PS3 controller to Arduino  
 https://www.youtube.com/watch?v=q3vXTX6Qe54&index=6&list=PLO0f6Q4xsjjWqoDQfAfPn82070dT52kQ8
 - James Bruton's R6 Droid Playlist  
 https://www.youtube.com/watch?v=r6OZc07wp_g&list=PLpwJoq86vov9_0JeWSmoJSQCyFh-1q5LS&index=25
-- James Bruton's GitHub
+- James Bruton's GitHub  
 https://github.com/xrobots
