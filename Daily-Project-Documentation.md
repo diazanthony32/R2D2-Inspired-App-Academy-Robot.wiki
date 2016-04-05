@@ -40,7 +40,7 @@ Well, its almost the end and I wanted to go out with a bang, decided to make a R
 - Finished Leg Structure of the Droid
 - Started and created the Inner third leg of the droid
 - Created a copy of the Droid in three legged mode at a 22.5 degree angle (kinda cool)
-- You can view the pictures in [THIS](https://drive.google.com/folderview?id=0B-lo2EkiycDnN290bkpIczRTckU&usp=sharing) link
+- You can view the pictures from [THIS](https://drive.google.com/folderview?id=0B-lo2EkiycDnN290bkpIczRTckU&usp=sharing) link
 - Starting the details of the droid (eyepiece, vents, etc.)
 
 ##March
