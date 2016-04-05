@@ -67,5 +67,21 @@ Well, its almost the end and I wanted to go out with a bang, decided to make a R
 - Finished motor controlling with both left and right triggers
 - Going to look up multitasking controls for the droid 
 
-###Monday: March 21, 2016
-- Polishing up the Materials List
+###Monday: March 14, 2016
+- Polishing up the Materials List for Zack<3
+
+###Monday: March 21-25, 2016 (Spring Break)
+- Cut the majority of the body and head parts out
+
+###Wednesay: March 29, 2016
+- Submitted Wishlist for Zack<3 and waiting for approval
+
+###(I don't remember what happened here)
+
+###Monday: May 4, 2016
+- Recieved parts from Zack<3 (Slip ring, motors, casters)
+- Tested Motors for functionality
+- Sanded fully constructed body and head of droid (currently stands at about 21")
+
+###Monday: May 4, 2016
+- Testing motor capabilities and speed
