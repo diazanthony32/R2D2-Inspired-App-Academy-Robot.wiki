@@ -62,6 +62,8 @@ Mini Description:
 
 ###Links:
 ***
+- Link to all Photos and videos of project
+https://drive.google.com/folderview?id=0B-lo2EkiycDnN290bkpIczRTckU&usp=sharing
 - Connecting a PS3 controller to Arduino  
 https://www.youtube.com/watch?v=q3vXTX6Qe54&index=6&list=PLO0f6Q4xsjjWqoDQfAfPn82070dT52kQ8
 - James Bruton's R6 Droid Playlist  
