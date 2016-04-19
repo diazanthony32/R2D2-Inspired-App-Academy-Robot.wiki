@@ -12,12 +12,12 @@ And once the project is done, all features can be found here.
 ###Possible R2 Features:
 ***
 - **Fully Constructed R2 Droid**    
-Date Completed:    
+Date Completed: 04/01/2016    
 Mini Description:    
 
 - **Bluetooth Control Setup**    
-Date Completed:    
-Mini Description:    
+Date Completed: 03/14/2016    
+Mini Description: Bluetooth    
 
 - **Custom Bluetooth Controller**    
 Date Completed:    
