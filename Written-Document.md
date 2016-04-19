@@ -1,0 +1,2 @@
+#Written Document
+My project is an R6 droid created using Arduinos and a frame built from scratch. This project will show the knowledge that I have gained through the App Academy and incorporate pieces of electronics that I have not used. The purpose of the project is to show future students 
