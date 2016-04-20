@@ -3,7 +3,7 @@
 This is the part where I set my expectations really high and watch them get 
 crushed in front of my eyes. Just Kidding. This is the general direction 
 I shall take my droid project in to try and pace myself instead of "going 
-all in". Eveything may not be completely finished but At least you know what 
+all in". Everything may not be completely finished but At least you know what 
 I was going for at the end. 
 
 This document will be updated as I complete desired feature or think of more. 
@@ -12,36 +12,47 @@ And once the project is done, all features can be found here.
 ###Possible R2 Features:
 ***
 - **Fully Constructed R2 Droid**    
-Date Completed: 04/01/2016    
-Mini Description:    
+Date Completed**:** 04/01/2016    
+Mini Description**:** Droid's body is completely built,     
+head is also finished, legs are still in progress.     
+(will update when finished)    
+***
 
 - **Bluetooth Control Setup**    
 Date Completed: 03/14/2016    
-Mini Description: Bluetooth    
+Mini Description: Bluetooth setup is controlled by a PS3 controller     
+from a bluetooth dongle and a Bluetooth shield on Arduino.     
+***
 
 - **Custom Bluetooth Controller**    
 Date Completed:    
 Mini Description:    
+***
 
 - **Head Turn Ability**    
-Date Completed:    
-Mini Description:    
+Date Completed: 04/15/2015    
+Mini Description:     
+***
 
 - **Working Projector** (How Cool!)    
 Date Completed:    
 Mini Description:    
+***
 
 - **Retractable 3rd Leg**    
 Date Completed:    
 Mini Description:    
+***
 
 - **LASERZ** :smile:    
 Date Completed:    
 Mini Description:    
+***
 
 - **LED stuff**    
 Date Completed:    
 Mini Description:    
+***
 
 - **Speakers and Sound**    
 Date Completed:    
