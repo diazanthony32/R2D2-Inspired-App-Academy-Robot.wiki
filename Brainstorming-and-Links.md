@@ -31,7 +31,9 @@ Mini Description:
 
 - **Head Turn Ability**    
 Date Completed: 04/15/2015    
-Mini Description:     
+Mini Description: Head is able to turn using bearings and PVC laying     
+around the house, connected to the head and motor is in place. Images     
+are in the link below.     
 ***
 
 - **Working Projector** (How Cool!)    
