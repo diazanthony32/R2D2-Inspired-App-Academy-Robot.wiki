@@ -59,20 +59,24 @@ Mini Description:
 - **Speakers and Sound**    
 Date Completed:    
 Mini Description:    
+***
 
 - **Interactable Panels with LEDs**    
 Date Completed:    
 Mini Description:    
+***
 
 - **Life Scanner on head**    
 Date Completed:    
 Mini Description:    
+***
 
 - **Camera on Eye to record**    
 Date Completed:    
 Mini Description:    
-
-
+***
+     
+     
 ###Links:
 ***
 - Link to all Photos and videos of project  
