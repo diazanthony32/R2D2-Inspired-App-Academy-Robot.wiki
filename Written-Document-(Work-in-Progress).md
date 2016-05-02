@@ -4,3 +4,4 @@ My project is an R6 droid created using Arduinos and a frame built from scratch.
 Throughout the process of the sketching, creation, and crafting of the droid, i used materials such as lightweight MDF for the exoskeleton of the droid, and used tinker-cad and 3D printing to help bring the droid to life. This idea and what has helped me through the creation of the droid was the help of a youtuber named [James Burton](https://www.youtube.com/channel/UCUbDcUPed50Y_7KmfCXKohA)(click his name to go to his channel). He too made a R6 droidbut his was entirely 3D printed. I try to make significant progress each week to try to others interested in the project as well as myself, for this is for the App Academy.
 
 To help buid my project, i had major help from my father. With him, i was able to gain access to tools, materials, and experitse that i may have to had before by myself.(Thanks dad) :+1: :smiley: 
+Although i have not finished the complete build of the droid 
