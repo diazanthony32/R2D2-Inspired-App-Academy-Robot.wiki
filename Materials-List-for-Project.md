@@ -18,7 +18,7 @@ This is what I (and you if you do it too) may need for this ambitious project. I
 - [2 Motors](https://www.servocity.com/html/30_rpm_gear_motor.html) ~$25 *(If you can find Cheaper that would be better)
 - [Gearmotor Power Connector Boards Item 605114](https://www.servocity.com/html/gearmotor_input_power_boards.html#.VvWOJPkrLIV) ~$1 (*If you buy the motors above)
 - [2 inch Wheel Casters](http://www.amazon.com/Reliable-Hardware-Company-RH-9005-SET--Diameter/dp/B00JJ18VIE/ref=sr_1_1?ie=UTF8&qid=1459870542&sr=8-1&keywords=2+inch+wheel+casters) ~$12
-- - 3D printer
+- 3D printer
 - 3D Filament (Lots Of It)
 - Wires For Days
 - Slip rings (For head turning)
