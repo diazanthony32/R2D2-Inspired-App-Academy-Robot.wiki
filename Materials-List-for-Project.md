@@ -21,6 +21,7 @@ This is what I (and you if you do it too) may need for this ambitious project. I
 
 ###Wishlist for Zach<3
 - [Nextrox 12V 120RPM Powerful High Torque DC Gear Box Motor Replacement Motor](http://www.amazon.com/Nextrox-120RPM-Powerful-Torque-Replacement/dp/B00B1KZ8UU?ie=UTF8&keywords=nextrox&qid=1462560867&ref_=sr_1_1&sr=8-1) ~$13
+- [Bluetooth Dongle](http://www.amazon.com/Kinivo-BTD-300-Bluetooth-Energy-adapter/dp/B005Z5HT2M?ie=UTF8&psc=1&redirect=true&ref_=oh_aui_detailpage_o00_s00) ~$10
 
 ###Possible
 - LEDs
