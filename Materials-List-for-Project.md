@@ -21,8 +21,6 @@ This is what I (and you if you do it too) may need for this ambitious project. I
 - 3D printer
 - 3D Filament (Lots Of It)
 - Wires For Days
-- Slip rings (For head turning)
-- Wheels
 - Screws and Nuts of different arrangements
 
 ###Wishlist for Zach<3
