@@ -1,7 +1,11 @@
 #Written Document
 My project is an R6 droid created using Arduinos and a frame built from scratch. This project will show the knowledge that I have gained through the App Academy and incorporate pieces of electronics that I have not used. The purpose of the project is to show future students the possibilities that App Academy Provides and have something that students can strive towards their final years of the App Academy.
 
-Throughout the process of the sketching, creation, and crafting of the droid, i used materials such as lightweight MDF for the exoskeleton of the droid, and used tinker-cad and 3D printing to help bring the droid to life. This idea and what has helped me through the creation of the droid was the help of a youtuber named [James Burton](https://www.youtube.com/channel/UCUbDcUPed50Y_7KmfCXKohA)(click his name to go to his channel). He too made a R6 droidbut his was entirely 3D printed. I try to make significant progress each week to try to others interested in the project as well as myself, for this is for the App Academy.
+Throughout the process of the sketching, creation, and crafting of the droid, i used materials such as lightweight MDF for the exoskeleton of the droid, and used tinker-cad and 3D printing to help bring the droid to life. This idea and what has helped me through the creation of the droid was the help of a youtuber named [James Burton](https://www.youtube.com/channel/UCUbDcUPed50Y_7KmfCXKohA)(click his name to go to his channel). He too made a R6 droid but his was entirely 3D printed. I try to make significant progress each week to try to others interested in the project as well as myself, for this is for the App Academy.
 
-To help buid my project, i had major help from my father. With him, i was able to gain access to tools, materials, and experitse that i may have to had before by myself.(Thanks dad) :+1: :smiley: 
-Although i have not finished the complete build of the droid 
+To help build my project, i had major help from my father. With him, i was able to gain access to tools, materials, and expertise that i may have to had before by myself.(Thanks dad) :+1: :smiley: 
+Although i have not finished the complete build of the droid (By that i mean completing all the functions I want it to) I will be continuing to work on the droid throughout its lifetime to get it to do everything i intended it to do. 
+
+From what I have done with the project(5/25/16), I was able to get the droid to move in all eight directions, and got the head to spin with the connected PS3 controller that I used to control the droid. There were many mishaps during the production though, for example the arduino not communicating with my computer, but even through those problems, I was able to find a way to fix it. The next steps would to add all the extra features in my Brainstorming list.
+
+I had an overall fun time building  the droid and would highly recommend it for others to attempt. 
